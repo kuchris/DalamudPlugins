@@ -23,3 +23,4 @@ Enable the repository and save, then open `/xlplugins` to install plugins.
 | MahjongXIV | Doman Mahjong solver and auto-play. | [Source](https://github.com/kuchris/MahjongXIV) · [Releases](https://github.com/kuchris/MahjongXIV/releases) |
 | XivMark | Configurable Frontline enemy job markers. | [Source](https://github.com/kuchris/xivmark) · [Releases](https://github.com/kuchris/xivmark/releases) |
 | XivType | Automatic typing for Keybound Brawler (English and Japanese clients). | [Source](https://github.com/kuchris/xivtype) · [Releases](https://github.com/kuchris/xivtype/releases) |
+| XivLanguage | Choose the JEDF language reported in Search Info. | [Source](https://github.com/kuchris/xivlanguage) · [Releases](https://github.com/kuchris/xivlanguage/releases) |

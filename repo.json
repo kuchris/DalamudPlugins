@@ -210,5 +210,34 @@
     "DownloadLinkTesting": "https://github.com/kuchris/xivtype/releases/download/0.1.75.0/XivType-0.1.75.0.zip",
     "LastUpdate": 1793232010,
     "Changelog": "0.1.75: the loop keeps waiting in a long queue instead of stopping after 5 minutes, and registers again if the registration drops. 0.1.74: window language picker (English, Japanese, Traditional Chinese). 0.1.73: Japanese client support; the loop accepts the Japanese Duty Ready; the window opens on entering. 0.1.72: the run loop exits the results screen automatically. 0.1.71: run loop and read-only chat window during the activity."
+  },
+  {
+    "Author": "kuchris",
+    "Name": "XivLanguage",
+    "InternalName": "XivLanguage",
+    "AssemblyVersion": "0.1.3.0",
+    "Description": "Set your reported JEDF language with /xivlang while keeping your existing game localization.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kuchris/xivlanguage",
+    "Tags": [
+      "language",
+      "localization",
+      "social"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/kuchris/xivlanguage/0.1.3.0/images/icon.png",
+    "Punchline": "Choose the client language reported in Search Info.",
+    "AcceptsFeedback": true,
+    "TestingAssemblyVersion": "0.1.3.0",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/kuchris/xivlanguage/releases/download/0.1.3.0/XivLanguage-0.1.3.0.zip",
+    "DownloadLinkUpdate": "https://github.com/kuchris/xivlanguage/releases/download/0.1.3.0/XivLanguage-0.1.3.0.zip",
+    "DownloadLinkTesting": "https://github.com/kuchris/xivlanguage/releases/download/0.1.3.0/XivLanguage-0.1.3.0.zip",
+    "LastUpdate": 1796035383,
+    "Changelog": "Initial public release with /xivlang commands, a language picker, and a JEDF icon."
   }
 ]
