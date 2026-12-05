@@ -239,5 +239,34 @@
     "DownloadLinkTesting": "https://github.com/kuchris/xivlanguage/releases/download/0.1.3.0/XivLanguage-0.1.3.0.zip",
     "LastUpdate": 1796035383,
     "Changelog": "Initial public release with /xivlang commands, a language picker, and a JEDF icon."
+  },
+  {
+    "Author": "kuchris",
+    "Name": "XIVoteck",
+    "InternalName": "XIVoteck",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Vote starters are anonymous in game, but the server still tells your client who it was. XIVoteck shows you.\n\nWhen a vote to abandon begins:\n- A small window next to the vote dialog shows the starter's name and world. It closes with the dialog.\n- Chat shows \"Vote by <name> @ <world>\". Click the name to target them, or right-click for the player menu.\n\nOpen settings with /xivoteck to move the window or turn either one off.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kuchris/XIVoteck",
+    "Tags": [
+      "vote",
+      "party",
+      "duty"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/kuchris/XIVoteck/0.1.0.0/XIVoteck/images/icon.png",
+    "Punchline": "See who started a vote to abandon.",
+    "AcceptsFeedback": false,
+    "TestingAssemblyVersion": "0.1.0.0",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/kuchris/XIVoteck/releases/download/0.1.0.0/XIVoteck-0.1.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/kuchris/XIVoteck/releases/download/0.1.0.0/XIVoteck-0.1.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/kuchris/XIVoteck/releases/download/0.1.0.0/XIVoteck-0.1.0.0.zip",
+    "LastUpdate": 1796488039,
+    "Changelog": "Initial public release: shows who started a vote to abandon, in a window next to the vote dialog and as a clickable name in chat."
   }
 ]
