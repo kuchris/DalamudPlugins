@@ -25,3 +25,4 @@ Enable the repository and save, then open `/xlplugins` to install plugins.
 | XivType | Automatic typing for Keybound Brawler (English and Japanese clients). | [Source](https://github.com/kuchris/xivtype) · [Releases](https://github.com/kuchris/xivtype/releases) |
 | XivLanguage | Choose the JEDF language reported in Search Info. | [Source](https://github.com/kuchris/xivlanguage) · [Releases](https://github.com/kuchris/xivlanguage/releases) |
 | XIVoteck | Shows who started a vote to abandon. | [Source](https://github.com/kuchris/XIVoteck) · [Releases](https://github.com/kuchris/XIVoteck/releases) |
+| XivPress | Hold a hotbar key to repeat a skill. | [Source](https://github.com/kuchris/xivpress) · [Releases](https://github.com/kuchris/xivpress/releases) |

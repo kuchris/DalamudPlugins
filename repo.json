@@ -268,5 +268,33 @@
     "DownloadLinkTesting": "https://github.com/kuchris/XIVoteck/releases/download/0.1.0.0/XIVoteck-0.1.0.0.zip",
     "LastUpdate": 1796488039,
     "Changelog": "Initial public release: shows who started a vote to abandon, in a window next to the vote dialog and as a clickable name in chat."
+  },
+  {
+    "Author": "kuchris",
+    "Name": "XivPress",
+    "InternalName": "XivPress",
+    "AssemblyVersion": "0.1.5.0",
+    "Description": "Repeat skills while holding their existing keyboard bindings. Configure the delay, interval and slots with /xivpress.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kuchris/xivpress",
+    "Tags": [
+      "hotbar",
+      "keyboard"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/kuchris/xivpress/0.1.5.0/images/icon.png",
+    "Punchline": "Hold a hotbar key to repeat its action.",
+    "AcceptsFeedback": true,
+    "TestingAssemblyVersion": "0.1.5.0",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/kuchris/xivpress/releases/download/0.1.5.0/XivPress-0.1.5.0.zip",
+    "DownloadLinkUpdate": "https://github.com/kuchris/xivpress/releases/download/0.1.5.0/XivPress-0.1.5.0.zip",
+    "DownloadLinkTesting": "https://github.com/kuchris/xivpress/releases/download/0.1.5.0/XivPress-0.1.5.0.zip",
+    "LastUpdate": 1797658271,
+    "Changelog": "Initial public release with hold-to-repeat skills, per-slot and per-bar controls, configurable timing, hotbar feedback and WASD exclusions."
   }
 ]
