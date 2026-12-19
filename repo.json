@@ -274,7 +274,7 @@
     "Name": "XivPress",
     "InternalName": "XivPress",
     "AssemblyVersion": "0.1.5.0",
-    "Description": "Repeat skills while holding their existing keyboard bindings. Configure the delay, interval and slots with /xivpress.",
+    "Description": "Hold a hotbar key to repeat a skill until you let go. Quick taps work as usual.\n\nUse /xivpress to enable individual slots or entire hotbars and adjust the start delay and repeat speed. WASD keys never trigger repeats.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kuchris/xivpress",
     "Tags": [
