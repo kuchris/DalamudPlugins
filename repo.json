@@ -273,28 +273,29 @@
     "Author": "kuchris",
     "Name": "XivPress",
     "InternalName": "XivPress",
-    "AssemblyVersion": "0.1.5.0",
-    "Description": "Hold a hotbar key to repeat a skill until you let go. Quick taps work as usual.\n\nUse /xivpress to enable individual slots or entire hotbars and adjust the start delay and repeat speed. WASD keys never trigger repeats.",
+    "AssemblyVersion": "0.1.6.0",
+    "Description": "Hold a hotbar key to repeat a skill or combat macro until you let go. Quick taps work as usual.\n\nUse /xivpress to choose slots or entire hotbars, adjust timing, and toggle combat macros. WASD keys never trigger repeats.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/kuchris/xivpress",
     "Tags": [
       "hotbar",
-      "keyboard"
+      "keyboard",
+      "macros"
     ],
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/kuchris/xivpress/0.1.5.0/images/icon.png",
-    "Punchline": "Hold a hotbar key to repeat its action.",
+    "IconUrl": "https://raw.githubusercontent.com/kuchris/xivpress/0.1.6.0/images/icon.png",
+    "Punchline": "Hold a hotbar key to repeat a skill or combat macro.",
     "AcceptsFeedback": true,
-    "TestingAssemblyVersion": "0.1.5.0",
+    "TestingAssemblyVersion": "0.1.6.0",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/kuchris/xivpress/releases/download/0.1.5.0/XivPress-0.1.5.0.zip",
-    "DownloadLinkUpdate": "https://github.com/kuchris/xivpress/releases/download/0.1.5.0/XivPress-0.1.5.0.zip",
-    "DownloadLinkTesting": "https://github.com/kuchris/xivpress/releases/download/0.1.5.0/XivPress-0.1.5.0.zip",
-    "LastUpdate": 1797658271,
-    "Changelog": "Initial public release with hold-to-repeat skills, per-slot and per-bar controls, configurable timing, hotbar feedback and WASD exclusions."
+    "DownloadLinkInstall": "https://github.com/kuchris/xivpress/releases/download/0.1.6.0/XivPress-0.1.6.0.zip",
+    "DownloadLinkUpdate": "https://github.com/kuchris/xivpress/releases/download/0.1.6.0/XivPress-0.1.6.0.zip",
+    "DownloadLinkTesting": "https://github.com/kuchris/xivpress/releases/download/0.1.6.0/XivPress-0.1.6.0.zip",
+    "LastUpdate": 1798445496,
+    "Changelog": "Adds combat macro repeats for /ac and /pac, including /pac Place <t>. Fixes hotbar 1 when the pet bar is visible and improves input handling. Combat macros are enabled by default. Use /xivpress to turn them off or /xivpress status to check interruptions."
   }
 ]
