@@ -26,3 +26,4 @@ Enable the repository and save, then open `/xlplugins` to install plugins.
 | XivLanguage | Choose the JEDF language reported in Search Info. | [Source](https://github.com/kuchris/xivlanguage) · [Releases](https://github.com/kuchris/xivlanguage/releases) |
 | XIVoteck | Shows who started a vote to abandon. | [Source](https://github.com/kuchris/XIVoteck) · [Releases](https://github.com/kuchris/XIVoteck/releases) |
 | XivPress | Hold a hotbar key to repeat a skill or combat macro. | [Source](https://github.com/kuchris/xivpress) · [Releases](https://github.com/kuchris/xivpress/releases) |
+| XIV FD Online | Get notified when friends come online or go offline. | [Source](https://github.com/kuchris/xivfdonline) · [Releases](https://github.com/kuchris/xivfdonline/releases) |

@@ -297,5 +297,33 @@
     "DownloadLinkTesting": "https://github.com/kuchris/xivpress/releases/download/0.1.6.0/XivPress-0.1.6.0.zip",
     "LastUpdate": 1798445496,
     "Changelog": "Adds combat macro repeats for /ac and /pac, including /pac Place <t>. Fixes hotbar 1 when the pet bar is visible and improves input handling. Combat macros are enabled by default. Use /xivpress to turn them off or /xivpress status to check interruptions."
+  },
+  {
+    "Author": "kuchris",
+    "Name": "XIV FD Online",
+    "InternalName": "xivfdonline",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Notifies you when a friend comes online or goes offline. Your friends do not need to install anything.\n\nFriends on your current world are covered by the friend list. Friends on other worlds are looked up one by one, for the friend groups you choose in the settings (★ by default).\n\nThe plugin sends friend list requests automatically while you play. Use at your own risk. Slash command: /fdonline",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kuchris/xivfdonline",
+    "Tags": [
+      "friend",
+      "online",
+      "notification"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Get notified when friends come online or go offline.",
+    "Changelog": "First public release.",
+    "AcceptsFeedback": true,
+    "TestingAssemblyVersion": "0.1.0.0",
+    "TestingDalamudApiLevel": 15,
+    "LastUpdate": 1798615376,
+    "DownloadLinkInstall": "https://github.com/kuchris/xivfdonline/releases/download/0.1.0.0/xivfdonline-0.1.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/kuchris/xivfdonline/releases/download/0.1.0.0/xivfdonline-0.1.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/kuchris/xivfdonline/releases/download/0.1.0.0/xivfdonline-0.1.0.0.zip"
   }
 ]
