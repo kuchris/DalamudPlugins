@@ -325,5 +325,36 @@
     "DownloadLinkInstall": "https://github.com/kuchris/xivfdonline/releases/download/0.1.0.0/xivfdonline-0.1.0.0.zip",
     "DownloadLinkUpdate": "https://github.com/kuchris/xivfdonline/releases/download/0.1.0.0/xivfdonline-0.1.0.0.zip",
     "DownloadLinkTesting": "https://github.com/kuchris/xivfdonline/releases/download/0.1.0.0/xivfdonline-0.1.0.0.zip"
+  },
+  {
+    "Author": "LeftEarbud, kuchris (unofficial fix)",
+    "Name": "DeepDungeonHelper (unofficial fix)",
+    "Punchline": "Deep dungeon assistant with English client fixes. Unofficial build. / 深宮自動化，英文客戶端修正版（非官方）",
+    "InternalName": "DeepDungeonHelper",
+    "AssemblyVersion": "1.0.6.1",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": true,
+    "Description": "Unofficial modified build of Deep Dungeon Helper (Global 1.0.6.1) by LeftEarbud. Please do not report problems with this build to the original author.\n\nFixes: English Palace of the Dead entry and delete-save windows, the Eureka Orthos transfer dialogue, unresponsive coffers, UI flicker, and holding attacks while Orthos Ymir counters. Boss spin is unchanged.\n\nRequires Palantir and a supported rotation plugin. Disable the official DeepDungeonHelper first: both use the same internal name and settings. Automation is against the game rules. Use at your own risk. Slash command: /ddh\n\n非官方修改版，問題請不要回報給原作者。安裝前請先停用官方版。自動操作有封號風險，請自行決定。",
+    "IconUrl": "https://raw.githubusercontent.com/kuchris/DeepDungeonHelper-fix/main/src/NewFolder3.Decompiled/images/icon.png",
+    "RepoUrl": "https://github.com/kuchris/DeepDungeonHelper-fix",
+    "LoadPriority": 0,
+    "Tags": [
+      "deep dungeon",
+      "DDH",
+      "Palace of the Dead",
+      "Eureka Orthos",
+      "automation"
+    ],
+    "AcceptsFeedback": false,
+    "TestingAssemblyVersion": "1.0.6.1",
+    "TestingDalamudApiLevel": 15,
+    "LastUpdate": 1798831275,
+    "DownloadLinkInstall": "https://github.com/kuchris/DeepDungeonHelper-fix/releases/download/1.0.6.1/DeepDungeonHelper-fix-1.0.6.1.zip",
+    "DownloadLinkUpdate": "https://github.com/kuchris/DeepDungeonHelper-fix/releases/download/1.0.6.1/DeepDungeonHelper-fix-1.0.6.1.zip",
+    "DownloadLinkTesting": "https://github.com/kuchris/DeepDungeonHelper-fix/releases/download/1.0.6.1/DeepDungeonHelper-fix-1.0.6.1.zip",
+    "Changelog": "Based on official 1.0.6.1. Adds English client fixes, a closer retry for unresponsive coffers, a UI flicker fix, and holds attacks while Orthos Ymir counters. Boss spin is unchanged."
   }
 ]

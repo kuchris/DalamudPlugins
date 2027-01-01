@@ -27,3 +27,4 @@ Enable the repository and save, then open `/xlplugins` to install plugins.
 | XIVoteck | Shows who started a vote to abandon. | [Source](https://github.com/kuchris/XIVoteck) · [Releases](https://github.com/kuchris/XIVoteck/releases) |
 | XivPress | Hold a hotbar key to repeat a skill or combat macro. | [Source](https://github.com/kuchris/xivpress) · [Releases](https://github.com/kuchris/xivpress/releases) |
 | XIV FD Online | Get notified when friends come online or go offline. | [Source](https://github.com/kuchris/xivfdonline) · [Releases](https://github.com/kuchris/xivfdonline/releases) |
+| DeepDungeonHelper (unofficial fix) | Deep dungeon automation with English client fixes, based on [LeftEarbud's build](https://github.com/imztm123/ZTMminitools). | [Source](https://github.com/kuchris/DeepDungeonHelper-fix) · [Releases](https://github.com/kuchris/DeepDungeonHelper-fix/releases) |
